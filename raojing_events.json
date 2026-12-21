@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "全台宮廟遶境活動",
-    "generatedAt": "2026-12-17T09:52:51+08:00",
+    "generatedAt": "2026-12-21T23:18:20+08:00",
     "timezone": "Asia/Taipei",
     "query": {
       "startDate": "2026-01-01",
@@ -11,8 +11,9 @@
       "keyword": "",
       "favoritesOnly": false
     },
-    "eventCount": 461,
-    "schemaVersion": 1
+    "eventCount": 462,
+    "schemaVersion": 1,
+    "dataVersion": 1
   },
   "events": [
     {
@@ -4163,6 +4164,15 @@
       "district": "永康區",
       "source": "facebook",
       "sourceUrl": "https://facebook.com/100064912531462/posts/pfbid02mggNG5LmszEm4CEPWEYBGuPUmTwjxP5fF3eBciQob8xJZ8a6yJtXmQ1gVtgxN8LXl/"
+    },
+    {
+      "date": "2027-03-27 ~ 2027-03-28",
+      "title": "台南下營茅港尾天后宮天上聖母前往台南祀典大天后宮赴郡會香",
+      "templeName": "茅港尾天后宮",
+      "county": "臺南市",
+      "district": "下營區",
+      "source": "facebook",
+      "sourceUrl": "https://www.facebook.com/share/p/1AGFzxYQCX/?mibextid=wwXIfr"
     }
   ]
 }

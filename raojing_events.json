@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "全台宮廟遶境活動",
-    "generatedAt": "2026-12-24T00:41:16+08:00",
+    "generatedAt": "2026-12-24T01:35:31+08:00",
     "timezone": "Asia/Taipei",
     "query": {
       "startDate": "2026-01-01",
@@ -11,9 +11,9 @@
       "keyword": "",
       "favoritesOnly": false
     },
-    "eventCount": 562,
+    "eventCount": 568,
     "schemaVersion": 1,
-    "dataVersion": 8
+    "dataVersion": 9
   },
   "events": [
     {
@@ -5073,6 +5073,60 @@
       "district": "布袋鎮",
       "source": "官方公告",
       "sourceUrl": "https://www.facebook.com/share/p/19tG5zUxb4/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "嘉邑灣內池龍宮前往馬鳴山鎮安宮/北港武德宮/笨港口港口宮/麻豆代天府鑑醮回鑾",
+      "templeName": "嘉邑池龍宮",
+      "county": "嘉義縣",
+      "district": "六腳鄉",
+      "source": "facebook",
+      "sourceUrl": "https://www.facebook.com/share/p/1DRFiBtqcZ/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "太保水牛厝玉皇宮恭迎五年千歲、天上聖母祈安遶境",
+      "templeName": "水牛厝玉皇宮",
+      "county": "嘉義縣",
+      "district": "太保市",
+      "source": "facebook",
+      "sourceUrl": "https://www.facebook.com/share/p/1A5Kqncm16/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2026-12-25 ~ 2026-12-26",
+      "title": "瑞華堂前往花蓮慈惠堂總堂謁祖進香",
+      "templeName": "瑞華堂",
+      "county": "高雄市",
+      "district": "岡山區",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/p/1ESE1cNRL1/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "臺北聖聯轎班會二鎮保安廣澤尊王暨列位尊神開光啟靈",
+      "templeName": "臺北聖聯轎班會",
+      "county": "新北市",
+      "district": "泰山區",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/p/1KnNLRK25o/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "白沙屯媽祖慈心聖母聯誼會回祖廟白沙屯拱天宮 謁祖刈火、三載圓科",
+      "templeName": "慈心聖母聯誼會",
+      "county": "彰化縣",
+      "district": "伸港鄉",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/p/1EamsX831t/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2027-01-24",
+      "title": "台東威虎堂十週年謁祖回鑾遶境大典",
+      "templeName": "台東威虎堂",
+      "county": "臺東縣",
+      "district": "關山鎮",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/p/1AwGux8q1o/?mibextid=wwXIfr"
     }
   ]
 }

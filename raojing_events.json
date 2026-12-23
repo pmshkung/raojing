@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "全台宮廟遶境活動",
-    "generatedAt": "2026-12-22T09:23:21+08:00",
+    "generatedAt": "2026-12-23T11:27:53+08:00",
     "timezone": "Asia/Taipei",
     "query": {
       "startDate": "2026-01-01",
@@ -11,9 +11,9 @@
       "keyword": "",
       "favoritesOnly": false
     },
-    "eventCount": 464,
+    "eventCount": 465,
     "schemaVersion": 1,
-    "dataVersion": 2
+    "dataVersion": 3
   },
   "events": [
     {
@@ -4191,6 +4191,15 @@
       "district": "北斗鎮",
       "source": "facebook",
       "sourceUrl": "https://www.facebook.com/share/p/1DfbpEpBNj/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "臺南北門雙春奉天宮往台南天壇覲朝/東獄殿覆旨暨往白沙屯鎮南宮/新營太子宮謁祖進香回鑾繞境",
+      "templeName": "奉天宮",
+      "county": "臺南市",
+      "district": "北門區",
+      "source": "facebook",
+      "sourceUrl": "https://www.facebook.com/share/p/19zhf5ApVX/?mibextid=wwXIfr"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "全台宮廟遶境活動",
-    "generatedAt": "2026-12-23T13:56:19+08:00",
+    "generatedAt": "2026-12-24T00:27:57+08:00",
     "timezone": "Asia/Taipei",
     "query": {
       "startDate": "2026-01-01",
@@ -11,9 +11,9 @@
       "keyword": "",
       "favoritesOnly": false
     },
-    "eventCount": 558,
+    "eventCount": 561,
     "schemaVersion": 1,
-    "dataVersion": 6
+    "dataVersion": 7
   },
   "events": [
     {
@@ -5037,6 +5037,33 @@
       "district": "安南區",
       "source": "facebook",
       "sourceUrl": "https://facebook.com/100064912531462/posts/pfbid0iGghKGk9DYTib64LYLrWxPevdpQVYRfXXECYcVwag4eXzLWTXzCvbcwuAu9SSdgtl/"
+    },
+    {
+      "date": "2027-03-13 ~ 2027-03-14",
+      "title": "內門南海紫竹寺3/13~3/14羅漢門迎佛祖",
+      "templeName": "內門南海紫竹寺",
+      "county": "高雄市",
+      "district": "內門區",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/1F4PQ5A6NY/"
+    },
+    {
+      "date": "2027-03-20 ~ 2027-03-21",
+      "title": "內門南海紫竹寺3/20~3/21羅漢門迎佛祖",
+      "templeName": "內門南海紫竹寺",
+      "county": "高雄市",
+      "district": "內門區",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/1F4PQ5A6NY/"
+    },
+    {
+      "date": "2027-10-30 ~ 2027-11-06",
+      "title": "丁未正科東港迎王平安祭典",
+      "templeName": "財團法人台灣省屏東縣東港東隆宮",
+      "county": "屏東縣",
+      "district": "東港鎮",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/p/1BNR6eD4Fs/?mibextid=wwXIfr"
     }
   ]
 }

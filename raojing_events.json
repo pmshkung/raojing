@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "全台宮廟遶境活動",
-    "generatedAt": "2026-12-24T00:27:57+08:00",
+    "generatedAt": "2026-12-24T00:41:16+08:00",
     "timezone": "Asia/Taipei",
     "query": {
       "startDate": "2026-01-01",
@@ -11,9 +11,9 @@
       "keyword": "",
       "favoritesOnly": false
     },
-    "eventCount": 561,
+    "eventCount": 562,
     "schemaVersion": 1,
-    "dataVersion": 7
+    "dataVersion": 8
   },
   "events": [
     {
@@ -5064,6 +5064,15 @@
       "district": "東港鎮",
       "source": "官方公告",
       "sourceUrl": "https://www.facebook.com/share/p/1BNR6eD4Fs/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "過溝聖三壇祈安遶境入火安座",
+      "templeName": "過溝聖三壇",
+      "county": "嘉義縣",
+      "district": "布袋鎮",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/p/19tG5zUxb4/?mibextid=wwXIfr"
     }
   ]
 }

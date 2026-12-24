@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "全台宮廟遶境活動",
-    "generatedAt": "2026-12-24T01:35:31+08:00",
+    "generatedAt": "2026-12-24T17:36:07+08:00",
     "timezone": "Asia/Taipei",
     "query": {
       "startDate": "2026-01-01",
@@ -11,9 +11,9 @@
       "keyword": "",
       "favoritesOnly": false
     },
-    "eventCount": 568,
+    "eventCount": 574,
     "schemaVersion": 1,
-    "dataVersion": 9
+    "dataVersion": 11
   },
   "events": [
     {
@@ -5127,6 +5127,60 @@
       "district": "關山鎮",
       "source": "官方公告",
       "sourceUrl": "https://www.facebook.com/share/p/1AwGux8q1o/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2027-01-17",
+      "title": "草湖寮聖安堂前往開基玉皇宮/八協境東嶽殿恭請天旨地令",
+      "templeName": "草湖寮聖安堂",
+      "county": "臺南市",
+      "district": "安南區",
+      "source": "facebook",
+      "sourceUrl": "https://www.facebook.com/share/p/1JfRpzyWzx/"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "白河澤福堂 契合金蘭轎班會創會十週年會香暨回鑾遶境大典",
+      "templeName": "白河澤福堂",
+      "county": "臺南市",
+      "district": "白河區",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/p/1BqHZyHzUH/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "柳營慈靈宮徒步前往北港朝天宮謁祖進香",
+      "templeName": "柳營慈靈宮",
+      "county": "臺南市",
+      "district": "柳營區",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/p/1CzPKWinVD/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "鹿港車埕玉渠宮祈安禮斗法會恭請天上聖母平安遶境",
+      "templeName": "玉渠宮",
+      "county": "彰化縣",
+      "district": "鹿港鎮",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/r/1KqTZaDQLa/"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "七股城仔內文衡殿開基山西夫子來臺三百六十六週年請水遶境大典",
+      "templeName": "文衡殿",
+      "county": "臺南市",
+      "district": "七股區",
+      "source": "facebook",
+      "sourceUrl": "https://www.facebook.com/share/p/19xYdkKJqL/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "大寮開基李千堂聖德宮啟建三朝王船醮恭送代天巡狩千歲爺、遊天河平安遶境",
+      "templeName": "大寮開基李千堂聖德宮",
+      "county": "高雄市",
+      "district": "大寮區",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/p/19nGTPi75e/?mibextid=wwXIfr"
     }
   ]
 }

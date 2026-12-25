@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "全台宮廟遶境活動",
-    "generatedAt": "2026-12-24T17:36:07+08:00",
+    "generatedAt": "2026-12-25T21:18:07+08:00",
     "timezone": "Asia/Taipei",
     "query": {
       "startDate": "2026-01-01",
@@ -11,9 +11,9 @@
       "keyword": "",
       "favoritesOnly": false
     },
-    "eventCount": 574,
+    "eventCount": 575,
     "schemaVersion": 1,
-    "dataVersion": 11
+    "dataVersion": 12
   },
   "events": [
     {
@@ -5181,6 +5181,15 @@
       "district": "大寮區",
       "source": "官方公告",
       "sourceUrl": "https://www.facebook.com/share/p/19nGTPi75e/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2026-12-26 ~ 2026-12-27",
+      "title": "台上里昌安宮五朝清醮暨恭請聖火南巡賜福遶境大典",
+      "templeName": "台上里昌安宮",
+      "county": "高雄市",
+      "district": "岡山區",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/p/1QN23w9Qwc/"
     }
   ]
 }

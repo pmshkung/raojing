@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "全台宮廟遶境活動",
-    "generatedAt": "2026-12-25T21:34:55+08:00",
+    "generatedAt": "2026-12-25T21:56:54+08:00",
     "timezone": "Asia/Taipei",
     "query": {
       "startDate": "2026-01-01",
@@ -11,9 +11,9 @@
       "keyword": "",
       "favoritesOnly": false
     },
-    "eventCount": 603,
+    "eventCount": 605,
     "schemaVersion": 1,
-    "dataVersion": 13
+    "dataVersion": 14
   },
   "events": [
     {
@@ -5442,6 +5442,24 @@
       "district": "金城鎮",
       "source": "彙整站",
       "sourceUrl": "https://taiwanwhatson.com/cities/islands/"
+    },
+    {
+      "date": "2027-05-01",
+      "title": "蘇厝長興宮千歲爺出巡遶境第一日",
+      "templeName": "長興宮",
+      "county": "臺南市",
+      "district": "安定區",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/p/1AMAThgTnD/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2027-05-02",
+      "title": "蘇厝長興宮千歲爺出巡遶境第二日",
+      "templeName": "長興宮",
+      "county": "臺南市",
+      "district": "安定區",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/p/1AMAThgTnD/?mibextid=wwXIfr"
     }
   ]
 }

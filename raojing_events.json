@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "全台宮廟遶境活動",
-    "generatedAt": "2026-12-25T21:56:54+08:00",
+    "generatedAt": "2026-12-28T16:35:49+08:00",
     "timezone": "Asia/Taipei",
     "query": {
       "startDate": "2026-01-01",
@@ -11,9 +11,9 @@
       "keyword": "",
       "favoritesOnly": false
     },
-    "eventCount": 605,
+    "eventCount": 633,
     "schemaVersion": 1,
-    "dataVersion": 14
+    "dataVersion": 16
   },
   "events": [
     {
@@ -5460,6 +5460,258 @@
       "district": "安定區",
       "source": "官方公告",
       "sourceUrl": "https://www.facebook.com/share/p/1AMAThgTnD/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "大舍甲聖蓮宮前往嘉義布袋魍港海墘招軍買馬請火回駕遶境大典",
+      "templeName": "大舍甲聖蓮宮",
+      "county": "高雄市",
+      "district": "",
+      "source": "facebook",
+      "sourceUrl": "https://www.facebook.com/khris7187/posts/pfbid02VyKvr72vPX1s18b23xgUYgNGRg3Vzt68TERoV3cV9s9rm2yWojSMCVpVwt71juRcl"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "冬山母儀堂北極玄天上帝開光五載徒步謁祖進香",
+      "templeName": "冬山母儀堂",
+      "county": "宜蘭縣",
+      "district": "冬山鄉",
+      "source": "彙整站",
+      "sourceUrl": "http://northtempleschedule.blogspot.com/"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "紅毛港城隍廟前往土庫都城隍廟、中寮安溪城隍廟交誼會香、北港武德宮謁祖進香",
+      "templeName": "紅毛港城隍廟",
+      "county": "高雄市",
+      "district": "",
+      "source": "facebook",
+      "sourceUrl": "https://www.facebook.com/khris7187/posts/pfbid02VyKvr72vPX1s18b23xgUYgNGRg3Vzt68TERoV3cV9s9rm2yWojSMCVpVwt71juRcl"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "朴子莊家廣澤尊王前往義竹鳳山宮、新營太子宮、大槺榔育黎宮謁祖進香大典",
+      "templeName": "朴子莊家廣澤尊王",
+      "county": "嘉義縣",
+      "district": "朴子市",
+      "source": "facebook",
+      "sourceUrl": "https://facebook.com/100064269754211/posts/pfbid0SRgjvwQZYHR2nM6UokhJMR2ju8wSqnhj7Eb9dP5Lgb3ryK463A2ik1PZmjpZ4TYXl/"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "詹家太子元帥往礁溪聖德宮謁祖進香",
+      "templeName": "詹家太子元帥",
+      "county": "宜蘭縣",
+      "district": "礁溪鄉",
+      "source": "彙整站",
+      "sourceUrl": "http://northtempleschedule.blogspot.com/"
+    },
+    {
+      "date": "2027-01-03",
+      "title": "東山木柵代天宮三年一科平安遶境",
+      "templeName": "東山木柵代天宮",
+      "county": "臺南市",
+      "district": "東山區",
+      "source": "facebook",
+      "sourceUrl": "https://www.facebook.com/khris7187/posts/pfbid02VyKvr72vPX1s18b23xgUYgNGRg3Vzt68TERoV3cV9s9rm2yWojSMCVpVwt71juRcl"
+    },
+    {
+      "date": "2027-01-03",
+      "title": "林園陳府仙姑三載圓科遶境大典",
+      "templeName": "林園陳府仙姑",
+      "county": "高雄市",
+      "district": "林園區",
+      "source": "facebook",
+      "sourceUrl": "https://www.facebook.com/khris7187/posts/pfbid02VyKvr72vPX1s18b23xgUYgNGRg3Vzt68TERoV3cV9s9rm2yWojSMCVpVwt71juRcl"
+    },
+    {
+      "date": "2027-01-03",
+      "title": "無極龍濟宮北巡參香祈福活動",
+      "templeName": "台中無極龍濟宮",
+      "county": "臺中市",
+      "district": "",
+      "source": "facebook",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0bNRnAKSdYV1r1dcztp7LeFiKJWA2isfVcg9FDh8JbiMtjARYQyeRaqyMzwsQ2Xqhl&id=61577613122341"
+    },
+    {
+      "date": "2027-01-05",
+      "title": "高市威聖宮興合會文衡聖帝前往四湖參天宮開光啟靈平安遶境大典",
+      "templeName": "高市威聖宮興合會",
+      "county": "高雄市",
+      "district": "",
+      "source": "facebook",
+      "sourceUrl": "https://www.facebook.com/khris7187/posts/pfbid02VyKvr72vPX1s18b23xgUYgNGRg3Vzt68TERoV3cV9s9rm2yWojSMCVpVwt71juRcl"
+    },
+    {
+      "date": "2027-01-08 ~ 2027-01-09",
+      "title": "過溝聖三壇重修慶成入火安座祈安遶境大典",
+      "templeName": "過溝聖三壇",
+      "county": "嘉義縣",
+      "district": "",
+      "source": "facebook",
+      "sourceUrl": "https://facebook.com/100064269754211/posts/pfbid0SRgjvwQZYHR2nM6UokhJMR2ju8wSqnhj7Eb9dP5Lgb3ryK463A2ik1PZmjpZ4TYXl/"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "燕巢聖澤宮前往舊港口海墘招軍請火回駕遶境大典",
+      "templeName": "燕巢聖澤宮",
+      "county": "高雄市",
+      "district": "燕巢區",
+      "source": "facebook",
+      "sourceUrl": "https://www.facebook.com/khris7187/posts/pfbid02VyKvr72vPX1s18b23xgUYgNGRg3Vzt68TERoV3cV9s9rm2yWojSMCVpVwt71juRcl"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "高市顯在堂玉皇四殿下前往開基玉皇宮覲朝暨開光十週年回鑾遶境大典",
+      "templeName": "高市顯在堂",
+      "county": "高雄市",
+      "district": "",
+      "source": "facebook",
+      "sourceUrl": "https://www.facebook.com/khris7187/posts/pfbid02yQdLFwdupfM8wUeXh68AFJEWXaLcmFSKnC8zpxsCET14nfmtWaNhouX7zc3MMY4bl"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "白沙屯媽祖慈心聖母聯誼會往白沙屯拱天宮謁祖進香",
+      "templeName": "白沙屯媽祖慈心聖母聯誼會",
+      "county": "苗栗縣",
+      "district": "通霄鎮",
+      "source": "facebook",
+      "sourceUrl": "https://facebook.com/100064269754211/posts/pfbid0SRgjvwQZYHR2nM6UokhJMR2ju8wSqnhj7Eb9dP5Lgb3ryK463A2ik1PZmjpZ4TYXl/"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "大寮普惠宮前往佳冬塭仔普興宮謁祖進香",
+      "templeName": "大寮普惠宮",
+      "county": "高雄市",
+      "district": "大寮區",
+      "source": "facebook",
+      "sourceUrl": "https://www.facebook.com/khris7187/posts/pfbid02VyKvr72vPX1s18b23xgUYgNGRg3Vzt68TERoV3cV9s9rm2yWojSMCVpVwt71juRcl"
+    },
+    {
+      "date": "2027-01-11",
+      "title": "雙溪丁子蘭坑與坤溪迎關渡媽遶境",
+      "templeName": "",
+      "county": "新北市",
+      "district": "雙溪區",
+      "source": "彙整站",
+      "sourceUrl": "http://northtempleschedule.blogspot.com/"
+    },
+    {
+      "date": "2027-01-14",
+      "title": "壯圍靈玄宮恭祝道濟禪師聖誕25週年平安遶境",
+      "templeName": "壯圍靈玄宮",
+      "county": "宜蘭縣",
+      "district": "壯圍鄉",
+      "source": "彙整站",
+      "sourceUrl": "https://northtempleschedule.blogspot.com/?m=--sanitized--"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "里港松億茶莊吳府千歲前往南廠保安宮開光回駕遶境大典",
+      "templeName": "松億茶莊",
+      "county": "屏東縣",
+      "district": "里港鄉",
+      "source": "facebook",
+      "sourceUrl": "https://facebook.com/100064882802534/posts/pfbid02jE4HqvFd2HpJZcpBrQNfX6zBPLdM56DxF3xod8aQA9KCSXtjZy7bGhTqoDKfQtZal/"
+    },
+    {
+      "date": "2027-01-16",
+      "title": "三重林家五年羅千歲關聖帝君南巡進香回駕遶境",
+      "templeName": "三重林家",
+      "county": "新北市",
+      "district": "三重區",
+      "source": "彙整站",
+      "sourceUrl": "http://northtempleschedule.blogspot.com/"
+    },
+    {
+      "date": "2027-01-16",
+      "title": "彰化廷軒龍獅前往台西太帥壇謁祖進香",
+      "templeName": "彰化廷軒龍獅",
+      "county": "彰化縣",
+      "district": "",
+      "source": "facebook",
+      "sourceUrl": "https://facebook.com/100064269754211/posts/pfbid0SRgjvwQZYHR2nM6UokhJMR2ju8wSqnhj7Eb9dP5Lgb3ryK463A2ik1PZmjpZ4TYXl/"
+    },
+    {
+      "date": "2027-01-22",
+      "title": "小琉球哪福堂北巡祈安",
+      "templeName": "小琉球哪福堂",
+      "county": "宜蘭縣",
+      "district": "蘇澳鎮",
+      "source": "彙整站",
+      "sourceUrl": "https://northtempleschedule.blogspot.com/?m=--sanitized--"
+    },
+    {
+      "date": "2027-01-23 ~ 2027-01-24",
+      "title": "臺南丁天堂前往土城聖安宮、宜蘭三清宮、火山清虛宮謁祖進香",
+      "templeName": "臺南丁天堂",
+      "county": "臺南市",
+      "district": "",
+      "source": "facebook",
+      "sourceUrl": "https://www.facebook.com/khris7187/posts/pfbid02VyKvr72vPX1s18b23xgUYgNGRg3Vzt68TERoV3cV9s9rm2yWojSMCVpVwt71juRcl"
+    },
+    {
+      "date": "2027-01-24",
+      "title": "台北永興軒西秦王爺南巡進香回駕",
+      "templeName": "台北永興軒",
+      "county": "新北市",
+      "district": "永和區",
+      "source": "彙整站",
+      "sourceUrl": "http://northtempleschedule.blogspot.com/"
+    },
+    {
+      "date": "2027-01-30",
+      "title": "安南區土城郭家廣澤尊王往詩山鳳山寺謁祖回鑾遶境",
+      "templeName": "土城郭家",
+      "county": "臺南市",
+      "district": "安南區",
+      "source": "facebook",
+      "sourceUrl": "https://facebook.com/100064912531462/posts/pfbid02mmpPuf8VRrcWDb69EktuA3DCdBbvvYQQQXSwCey5e39uYv7TbYde6TtsC5jCWKfel/"
+    },
+    {
+      "date": "2027-01-30",
+      "title": "仁武聖虎堂前往田寮聖地招軍請火回鑾遶境",
+      "templeName": "仁武聖虎堂",
+      "county": "高雄市",
+      "district": "仁武區",
+      "source": "facebook",
+      "sourceUrl": "https://www.facebook.com/khris7187/posts/pfbid02VyKvr72vPX1s18b23xgUYgNGRg3Vzt68TERoV3cV9s9rm2yWojSMCVpVwt71juRcl"
+    },
+    {
+      "date": "2027-02-20",
+      "title": "北港朝天宮上元遶境",
+      "templeName": "北港朝天宮",
+      "county": "雲林縣",
+      "district": "北港鎮",
+      "source": "彙整站",
+      "sourceUrl": "https://hantabi.org/taiwan/articles/beigang-mazu-procession-2027"
+    },
+    {
+      "date": "2027-02-20",
+      "title": "松柏嶺受天宮元宵擔米糕桃暨遶境松柏坑庄",
+      "templeName": "松柏嶺受天宮",
+      "county": "南投縣",
+      "district": "名間鄉",
+      "source": "彙整站",
+      "sourceUrl": "https://folkwisdom.idv.tw/shoutian-temple-guide/"
+    },
+    {
+      "date": "2027-03-11 ~ 2027-03-12",
+      "title": "臺南善化東勢寮慶濟宮往祀典興濟宮、六甲赤山龍湖巖謁祖進香",
+      "templeName": "東勢寮慶濟宮",
+      "county": "臺南市",
+      "district": "善化區",
+      "source": "facebook",
+      "sourceUrl": "https://facebook.com/100064912531462/posts/pfbid02n5cvBARxRvbJpJMG2Hd8hD4M3hwNnJmFtu1n8vsD5TPAC1tsJY39hyF7yCw21BUvl/"
+    },
+    {
+      "date": "2027-03-20",
+      "title": "子龍廟永昌宮謁水請將繞境大典",
+      "templeName": "永昌宮",
+      "county": "臺南市",
+      "district": "佳里區",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/events/s/%E5%AD%90%E9%BE%8D%E5%BB%9F%E6%B0%B8%E6%98%8C%E5%AE%AE%E8%AC%81%E6%B0%B4%E8%AB%8B%E5%B0%87%E7%B9%9E%E5%A2%83%E5%A4%A7%E5%85%B8/1184162944057216/?mibextid=wwXIfr&rdid=eg6d810V4Mv9ZXFl&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F19whxo9CfD%2F%3Fmibextid%3DwwXIfr"
     }
   ]
 }

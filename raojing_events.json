@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "全台宮廟遶境活動",
-    "generatedAt": "2026-12-28T16:35:49+08:00",
+    "generatedAt": "2026-12-30T09:53:29+08:00",
     "timezone": "Asia/Taipei",
     "query": {
       "startDate": "2026-01-01",
@@ -11,9 +11,9 @@
       "keyword": "",
       "favoritesOnly": false
     },
-    "eventCount": 633,
+    "eventCount": 638,
     "schemaVersion": 1,
-    "dataVersion": 16
+    "dataVersion": 17
   },
   "events": [
     {
@@ -5712,6 +5712,51 @@
       "district": "佳里區",
       "source": "官方公告",
       "sourceUrl": "https://www.facebook.com/events/s/%E5%AD%90%E9%BE%8D%E5%BB%9F%E6%B0%B8%E6%98%8C%E5%AE%AE%E8%AC%81%E6%B0%B4%E8%AB%8B%E5%B0%87%E7%B9%9E%E5%A2%83%E5%A4%A7%E5%85%B8/1184162944057216/?mibextid=wwXIfr&rdid=eg6d810V4Mv9ZXFl&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F19whxo9CfD%2F%3Fmibextid%3DwwXIfr"
+    },
+    {
+      "date": "2027-10-01 ~ 2027-10-03",
+      "title": "七股龍山宮 丁未年 奉旨 池府千歲 南巡北狩 友宮交誼會香暨祈安遶境",
+      "templeName": "龍山宮",
+      "county": "臺南市",
+      "district": "七股區",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/p/1KyxJ13fXX/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2027-02-28",
+      "title": "大排竹六順宮天上聖母 四年一科祈安遶境大典",
+      "templeName": "六順宮",
+      "county": "臺南市",
+      "district": "白河區",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/p/1FTqrd4f4h/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2027-01-17",
+      "title": "桃園巡天府聖義會五年大科遶境祈安大典",
+      "templeName": "巡天府聖義會",
+      "county": "桃園市",
+      "district": "大溪區",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/p/1Cia3ZHvNB/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "員林福寧宮聖媽會三年圓科往大陸泉州天后宮謁祖進香回鑾聯合繞境大典",
+      "templeName": "福寧宮",
+      "county": "彰化縣",
+      "district": "員林市",
+      "source": "facebook",
+      "sourceUrl": "https://www.facebook.com/share/p/1G9PtyWo5o/?mibextid=wwXIfr"
+    },
+    {
+      "date": "2027-01-03",
+      "title": "旗山溪洲雙龍寺丙午年前往屏東牡丹旭海請火進香回駕遶境",
+      "templeName": "雙龍寺",
+      "county": "高雄市",
+      "district": "旗山區",
+      "source": "官方公告",
+      "sourceUrl": "https://www.facebook.com/share/p/1SvcaV1qh4/?mibextid=wwXIfr"
     }
   ]
 }
